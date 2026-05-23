@@ -1,0 +1,90 @@
+{
+  "title": "Coliseo Romano — Virtual Tour 360°",
+  "video": "../video_360_web.mp4",
+  "pois": [
+    {
+      "id":          "entrada",
+      "label":       "Entrada",
+      "timestamp":   2.0,
+      "cameraAngle": { "lon": 0, "lat": 0 },
+      "description": "Acceso principal al Coliseo"
+    },
+    {
+      "id":          "columnas",
+      "label":       "Columnata",
+      "timestamp":   16.0,
+      "cameraAngle": { "lon": 40, "lat": 5 },
+      "description": "Arcos y columnas del nivel superior"
+    },
+    {
+      "id":          "arena",
+      "label":       "La Arena",
+      "timestamp":   32.0,
+      "cameraAngle": { "lon": -20, "lat": -15 },
+      "description": "Piso de la arena central"
+    },
+    {
+      "id":          "graderio",
+      "label":       "Graderío",
+      "timestamp":   48.0,
+      "cameraAngle": { "lon": 60, "lat": 20 },
+      "description": "Las gradas donde se sentaba el público"
+    }
+  ],
+  "overlays": [
+    {
+      "id":        "historia",
+      "type":      "info",
+      "lon":       -30,
+      "lat":       -5,
+      "timeStart": 3.0,
+      "timeEnd":   14.0,
+      "data": {
+        "title":       "Coliseo Romano",
+        "description": "Construido entre 72–80 d.C. Capacidad para 80,000 espectadores.",
+        "action":      "Ver más"
+      }
+    },
+    {
+      "id":        "tour-ticket",
+      "type":      "price",
+      "lon":       35,
+      "lat":       -8,
+      "timeStart": 18.0,
+      "timeEnd":   30.0,
+      "data": {
+        "title":       "Tour Guiado",
+        "price":       "$450 MXN",
+        "description": "Incluye acceso al hipogeo subterráneo",
+        "action":      "Reservar"
+      }
+    },
+    {
+      "id":        "arquitectura",
+      "type":      "info",
+      "lon":       -45,
+      "lat":       -3,
+      "timeStart": 35.0,
+      "timeEnd":   50.0,
+      "data": {
+        "title":       "Arcos de Travertino",
+        "description": "80 arcos por planta. Piedra caliza traída desde Tívoli.",
+        "action":      "Historia"
+      }
+    },
+    {
+      "id":        "vip-box",
+      "type":      "price",
+      "lon":       40,
+      "lat":       -6,
+      "timeStart": 50.0,
+      "timeEnd":   62.0,
+      "data": {
+        "title":       "Palco Imperial",
+        "price":       "$890 MXN",
+        "description": "Experiencia VIP con guía privado",
+        "action":      "Reservar"
+      }
+    }
+  ]
+}

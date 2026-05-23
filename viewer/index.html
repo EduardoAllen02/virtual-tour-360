@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Tour 360°</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- 360° viewer -->
+    <div id="viewer">
+      <div id="file-picker">
+        <div class="picker-box">
+          <h2>Virtual Tour 360°</h2>
+          <p>Carga un video equirectangular<br>o proporciona un tour-config.json</p>
+          <label class="btn-primary">
+            Seleccionar video
+            <input id="local-video-input" type="file" accept="video/*" style="display:none">
+          </label>
+        </div>
+      </div>
+    </div>
+
+  <!-- Floating timeline (outside #app so it's fixed over the viewer) -->
+  <div id="timeline-bar">
+    <div id="tl-track">
+      <div id="tl-line"></div>
+      <div id="tl-fill"></div>
+      <canvas id="tl-ticks"></canvas>
+      <div id="tl-pois"></div>
+      <div id="tl-handle"></div>
+    </div>
+  </div>
+  </div>
+
+  <!-- Hidden video element (used as Three.js texture source) -->
+  <video id="tour-video" playsinline muted crossorigin="anonymous" style="display:none"></video>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.163.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.163.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="viewer.js"></script>
+</body>
+</html>
